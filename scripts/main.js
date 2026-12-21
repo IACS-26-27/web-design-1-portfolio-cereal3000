@@ -1,8 +1,17 @@
 // When you add a portfolio interaction, write a short comment explaining
 // what a visitor does and what changes on the page.
-function input(evt)
-document.querySelector
+const button = document.querySelector(".button");
+let cps = [];
 
 
-document.querySelector(".button")
-.addEventListener("click", input)
+button.addEventListener('click', () => {
+  const now = Date.now();
+
+  cps.push(now);
+  cps = cps.filter(timestamp => now - timestamp <= 1000);
+  if (cps.length >= 10) {
+    triggerEvent();
+
+    function triggerEvent() {
+      alert("insert thing later");
+}
