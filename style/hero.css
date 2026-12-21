@@ -7,7 +7,7 @@
   /* Full screen hero section */
   width: 100%;
   min-height: 100dvh;
-  background: #0033a0;
+  background: #020249;
   color: white;
   font-family: Futura;
   font-weight: bold;
@@ -29,7 +29,7 @@
 }
 .hero.active a {
   color: white;
-  text-decoration-color: #0033a0;
+  text-decoration-color: #1c3c80;
 }
 
 @media (max-width: 800px) {
@@ -46,3 +46,7 @@
 
 .hero h1 { font-size: clamp(2rem, 9vw, 5rem); overflow-wrap: anywhere; }
 .hero { padding: 2rem 1rem; }
+
+.button {
+  ;
+}
