@@ -46,3 +46,7 @@
 
 .hero h1 { font-size: clamp(2rem, 9vw, 5rem); overflow-wrap: anywhere; }
 .hero { padding: 2rem 1rem; }
+
+.button {
+  ;
+}
