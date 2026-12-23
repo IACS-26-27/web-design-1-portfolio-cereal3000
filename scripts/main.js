@@ -2,7 +2,7 @@
 // what a visitor does and what changes on the page.
 
 //everything below is ai slop, I need to see if it works
-const btn = document.getElementById('clickBtn');
+const btn = document.getElementById('button');
 const counterDisplay = document.getElementById('counter');
 
 let clickTimestamps = [];
